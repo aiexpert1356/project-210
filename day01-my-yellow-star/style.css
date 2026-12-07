@@ -1,0 +1,12 @@
+body {
+    background-color:midnightblue;
+    color: white;
+    text-align:center;
+}
+
+.star {
+    color: gold;
+    font-size: 200px;
+    display: inline-block;
+    cursor: pointer;
+}
