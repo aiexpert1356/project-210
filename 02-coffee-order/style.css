@@ -1,0 +1,26 @@
+body {
+background-color: #f4e8d8;
+text-align: center;
+font-family: Arial, 
+sans-serif;
+padding-top: 80px;
+}
+h1 {
+    color:#593821;
+
+}
+#coffee {
+    font-size:100px;
+}
+button {
+    background-color: #795035;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#message {
+    font-size: 20px;
+    color: brown;
+}
